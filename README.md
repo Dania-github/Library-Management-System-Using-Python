@@ -54,17 +54,9 @@ Handles:
 8. Exit
 ```
 ### How to run
-1. Clone the repository
+Run the program
    ```
-   library_managemnet.ipynb
-   ```
-3. Navigate to the project folder
-   ```
-   cd library-management-system
-   ```
-5. Run the program
-   ```
-   python main.py
+   python library_managemnet.ipynb
    ```
 ### Example Output
 
