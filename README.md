@@ -56,7 +56,7 @@ Handles:
 ### How to run
 1. Clone the repository
    ```
-   t clone https://github.com/your-username/library-management-system.git
+   library_managemnet.ipynb
    ```
 3. Navigate to the project folder
    ```
